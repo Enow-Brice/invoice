@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brico-Tech Invoice System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="invoice-container">
+    <header>
+      <h1>Brico-Tech Invoice</h1>
+      <p>Tech Services & Solutions</p>
+    </header>
+
+    <!-- Customer Info -->
+    <section class="customer-info">
+      <h2>Customer Details</h2>
+      <label>Name: <input type="text" id="customerName"></label>
+      <label>Email: <input type="email" id="customerEmail"></label>
+      <label>Phone: <input type="text" id="customerPhone"></label>
+    </section>
+
+    <!-- Services Table -->
+    <section class="services">
+      <h2>Services</h2>
+      <table id="invoiceTable">
+        <thead>
+          <tr>
+            <th>Description</th>
+            <th>Qty</th>
+            <th>Unit Price (FCFA)</th>
+            <th>Total (FCFA)</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="invoiceBody">
+          <!-- Dynamic Rows Here -->
+        </tbody>
+      </table>
+      <button onclick="addRow()">+ Add Service</button>
+    </section>
+
+    <!-- Totals -->
+    <section class="totals">
+      <p>Subtotal: <span id="subtotal">0</span> FCFA</p>
+      <p>Tax (19.25%): <span id="tax">0</span> FCFA</p>
+      <h3>Grand Total: <span id="grandTotal">0</span> FCFA</h3>
+    </section>
+
+    <!-- Actions -->
+    <section class="actions">
+      <button onclick="generateInvoice()">Generate Invoice</button>
+    </section>
+
+    <!-- Output -->
+    <section id="output" class="output"></section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
